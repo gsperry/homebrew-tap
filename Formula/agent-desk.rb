@@ -4,7 +4,7 @@
 class AgentDesk < Formula
   desc "Local GUI for the coding agents agent-manager runs"
   homepage "https://agent-desk.app"
-  version "0.1.14"
+  version "0.1.15"
   license "Apache-2.0"
 
   depends_on "agent-manager"
@@ -12,23 +12,23 @@ class AgentDesk < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/gsperry/agent-desk/releases/download/v0.1.14/agent-desk_0.1.14_darwin_arm64.tar.gz"
-      sha256 "ab01db52ac4e32ef302ea7220f28ef7440e45fc5b29a9eef0e39714104bd63b6"
+      url "https://github.com/gsperry/agent-desk/releases/download/v0.1.15/agent-desk_0.1.15_darwin_arm64.tar.gz"
+      sha256 "53f003b01405c353a39109121e1025303b811a1aa23766d0bd89cc6d2b82330f"
     end
     on_intel do
-      url "https://github.com/gsperry/agent-desk/releases/download/v0.1.14/agent-desk_0.1.14_darwin_amd64.tar.gz"
-      sha256 "758de77d7489c2ab60fb337f8a74f817dc29b00d7462c5b70dfd8736fbe980d7"
+      url "https://github.com/gsperry/agent-desk/releases/download/v0.1.15/agent-desk_0.1.15_darwin_amd64.tar.gz"
+      sha256 "396c9a638cabf4df71bb538a412db82997a25f9d17d275cbb76c842b6e744b79"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gsperry/agent-desk/releases/download/v0.1.14/agent-desk_0.1.14_linux_arm64.tar.gz"
-      sha256 "b24f853d556bfbfe13475131a75df0985b9fe37d1606e11208fc146f0e63e786"
+      url "https://github.com/gsperry/agent-desk/releases/download/v0.1.15/agent-desk_0.1.15_linux_arm64.tar.gz"
+      sha256 "50d0b2fb9938f91a2b09738acaebb9ad667e95a88fad3be0b2677e463d11bc0f"
     end
     on_intel do
-      url "https://github.com/gsperry/agent-desk/releases/download/v0.1.14/agent-desk_0.1.14_linux_amd64.tar.gz"
-      sha256 "f8f6199d5155afdb0f4e3b25e20f922c836f100c68457f40bf0f82698cfb1a99"
+      url "https://github.com/gsperry/agent-desk/releases/download/v0.1.15/agent-desk_0.1.15_linux_amd64.tar.gz"
+      sha256 "4e8c47c0cd658030ed1e9f6c42dba0e3cf9f14751aaca7af33bd5e96714a2dc1"
     end
   end
 
