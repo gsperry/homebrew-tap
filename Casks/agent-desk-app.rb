@@ -2,8 +2,8 @@
 # scripts/homebrew.sh from a release's SHA256SUMS. The app must be signed
 # and notarized before this goes into the tap.
 cask "agent-desk-app" do
-  version "0.1.15"
-  sha256 "aea50ff09024da48732b834a40f6610976118145bd3eb399cf29b7ce89fe3c7b"
+  version "0.1.16"
+  sha256 "2c26e821d19c042ded06317790dbb7e92198be00294102f5362732929b29b3d9"
 
   url "https://github.com/gsperry/agent-desk/releases/download/v#{version}/Agent-Desk_#{version}_macos.zip"
   name "Agent Desk"
